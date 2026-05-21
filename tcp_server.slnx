@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="tcp_cilent/tcp_cilent.csproj" Id="1715e43c-2e50-4513-acc4-0d5f27fd924a" />
+  <Project Path="tcp_server/tcp_server.csproj" />
+  <Project Path="UDP_client/UDP_client.csproj" Id="491499c8-ca11-43df-840d-cc9d2948ff26" />
+  <Project Path="UDP_server/UDP_server.csproj" Id="c5078dab-7566-4fb1-8bb8-90209b275043" />
+</Solution>
